@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+watchfiles
+python-dotenv
+langchain
+langchain-community
+langchain-ollama
+langchain-chroma
+chromadb
+pypdf
+python-multipart
+requests
+beautifulsoup4
+pandas
+openpyxl
+pytesseract
+pdf2image

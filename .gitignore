@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.env
+.env
+.DS_Store
+ipynb_checkpoints/
+.data/
+data/
+chroma_db/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next.js (frontend)
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+out/
+frontend/out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local tooling
+.vscode/

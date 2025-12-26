@@ -1,0 +1,9 @@
+**/node_modules
+**/.git
+**/.venv
+**/__pycache__
+**/chroma_db
+**/*.pyc
+**/.env
+**/.DS_Store
+
