@@ -2,6 +2,8 @@
 
 Bu repo, RAG (Retrieval-Augmented Generation) mimarisi kullanan modern bir chatbot şablonudur. Kendi dokümanlarınızı ekleyerek hızlıca özelleştirebilirsiniz.
 
+<img width="1779" height="1621" alt="rag_chatbot" src="https://github.com/user-attachments/assets/e582c5ce-9d99-4909-83e4-d9f0fce70eae" />
+
 ## Özellikler
 
 - **RAG Pipeline:** Chroma vektör veritabanı + embedding ile dokümanlardan bağlam çekip yanıt üretir.
