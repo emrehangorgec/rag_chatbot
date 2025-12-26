@@ -437,6 +437,7 @@ Yeni Soru:"""
     faq_matches = []
     faq_match = None
     best_hybrid_score = float("inf")
+    top_faq_matches = []
 
     if faq_results:
         print(f"[FAQ SEARCH] Query: '{search_query}'")

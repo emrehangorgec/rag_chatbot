@@ -36,6 +36,7 @@ services:
     environment:
       - NODE_TLS_REJECT_UNAUTHORIZED=0
       - WATCHPACK_POLLING=true
+      - BACKEND_URL=http://backend:8000
     depends_on:
       - backend
     restart: unless-stopped

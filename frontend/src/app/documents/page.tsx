@@ -17,14 +17,10 @@ export default function DocumentsPage() {
   const [docCount, setDocCount] = useState(0)
   const [isLoadingDocs, setIsLoadingDocs] = useState(true)
 
-  const apiBaseUrl = typeof window !== 'undefined'
-    ? `${window.location.protocol}//${window.location.hostname}:8001`
-    : "http://localhost:8001";
-
   const fetchDocuments = async () => {
     setIsLoadingDocs(true)
     try {
-      const response = await axios.get(`${apiBaseUrl}/documents`)
+      const response = await axios.get(`/api/documents`)
       setDocuments(response.data.documents)
       setDocCount(response.data.count)
     } catch (error) {
@@ -61,7 +57,7 @@ export default function DocumentsPage() {
     formData.append("file", file)
 
     try {
-      await axios.post(`${apiBaseUrl}/documents/upload`, formData, {
+      await axios.post(`/api/documents/upload`, formData, {
         headers: {
           "Content-Type": "multipart/form-data",
         },

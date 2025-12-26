@@ -60,18 +60,13 @@ export default function Home() {
     setIsLoading(true)
 
     try {
-      // Dinamik URL: Tarayıcı hangi adresteyse (localhost veya 192.168.x.x), API'ye de o adresten git.
-      const apiBaseUrl = typeof window !== 'undefined' 
-        ? `${window.location.protocol}//${window.location.hostname}:8001`
-        : "http://localhost:8001";
-
       // Son 6 mesajı geçmiş olarak gönder (Context window'u çok şişirmemek için)
       const history = messages.slice(-6).map(m => ({
         role: m.role,
         content: m.content
       }));
 
-      const response = await axios.post(`${apiBaseUrl}/query`, {
+      const response = await axios.post(`/api/query`, {
         question: userMessage.content,
         history: history
       })
